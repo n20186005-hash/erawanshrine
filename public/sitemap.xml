@@ -1051,4 +1051,25 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://erawanshrine.org/th/nearby/benjakitti-park/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://erawanshrine.org/th/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erawanshrine.org/en/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://erawanshrine.org/zh/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erawanshrine.org/th/nearby/benjakitti-park/" />
+  </url>
+  <url>
+    <loc>https://erawanshrine.org/en/nearby/benjakitti-park/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://erawanshrine.org/th/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erawanshrine.org/en/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://erawanshrine.org/zh/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erawanshrine.org/th/nearby/benjakitti-park/" />
+  </url>
+  <url>
+    <loc>https://erawanshrine.org/zh/nearby/benjakitti-park/</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://erawanshrine.org/th/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://erawanshrine.org/en/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://erawanshrine.org/zh/nearby/benjakitti-park/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://erawanshrine.org/th/nearby/benjakitti-park/" />
+  </url>
 </urlset>

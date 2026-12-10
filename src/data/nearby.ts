@@ -30,6 +30,7 @@ export const nearbyPlaces = [
   ['grand-hyatt-erawan','Grand Hyatt Erawan Bangkok','โรงแรมแกรนด์ไฮแอทเอราวัณ','曼谷爱侣湾君悦酒店','Hotel immediately beside the Erawan Shrine','โรงแรมที่ตั้งอยู่ติดกับศาลเอราวัณ','紧邻四面佛神坛的酒店'],
   ['phloen-chit-bts','Phloen Chit BTS Station','สถานีบีทีเอสเพลินจิต','奔集 BTS 站','BTS stop east of Chit Lom for a longer district walk','สถานีรถไฟฟ้าถัดจากชิดลมทางตะวันออก','奇隆以东、适合延伸步行路线的 BTS 站'],
   ['national-stadium-bts','National Stadium BTS Station','สถานีบีทีเอสสนามกีฬาแห่งชาติ','国家体育场 BTS 站','BTS station near MBK and the arts centre','สถานีใกล้เอ็มบีเคและหอศิลป์กรุงเทพฯ','靠近 MBK 与曼谷艺术文化中心的 BTS 站'],
+  ['benjakitti-park','Benjakitti Park','สวนเบญจกิติ','班嘉奇蒂公园','Lakeside paths and elevated wetland walks in Khlong Toei','ทางเดินริมทะเลสาบและทางเดินยกระดับชมพื้นที่ชุ่มน้ำในคลองเตย','在空堤区沿湖散步，从高架步道观察城市湿地'],
 ] as const;
 
 export type NearbyPlace = (typeof nearbyPlaces)[number];

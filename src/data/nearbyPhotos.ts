@@ -1,5 +1,6 @@
 /** Matching Wikimedia Commons file pages for the downloaded local photos. */
 export const nearbyPhotoSource: Record<string,string> = {
+  "benjakitti-park": "https://commons.wikimedia.org/wiki/File:Benjakitti_Park.jpg",
   "erawan-bangkok": "https://www.timeout.com/bangkok/shopping/erawan-bangkok",
   "amarin-plaza": "https://commons.wikimedia.org/wiki/File:Amarin_Plaza_Ratchaprasong_May_2021.jpg",
   "bangkok-art-culture-centre": "https://commons.wikimedia.org/wiki/File:Bangkok_Art_and_Culture_Centre_building.jpg",

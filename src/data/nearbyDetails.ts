@@ -1,5 +1,6 @@
 /** Editorial field notes. No unverified precise prices, hours, or coordinates. */
 export const details: Record<string,{kind:'mall'|'shrine'|'temple'|'museum'|'park'|'market'|'station'|'walk'|'hotel'; detail:[string,string,string]; operator:[string,string,string]}> = {
+ 'benjakitti-park':{kind:'park',detail:['Bangkok’s former tobacco factory grounds now include wetlands, planted islands and elevated walkways. Look down from the raised path to see how the channels separate the planted areas.','พื้นที่โรงงานยาสูบเดิมของกรุงเทพฯ กลายเป็นสวนที่มีพื้นที่ชุ่มน้ำ เกาะปลูกต้นไม้ และทางเดินยกระดับ จากทางเดินด้านบนจะเห็นร่องน้ำแบ่งพื้นที่ปลูกต้นไม้','曼谷旧烟草工厂用地如今设有湿地、植被岛和高架步道。站在高架段向下看，可以辨认水道如何分隔植被岛。'],operator:['Bangkok Metropolitan Administration','กรุงเทพมหานคร','曼谷市政府']},
  'centralworld':{kind:'mall',detail:['The broad forecourt and the crossroads-facing façade make the complex a useful orientation point.','ลานด้านหน้าและอาคารที่หันสู่สี่แยกช่วยให้มองเห็นทิศทางได้ง่าย','面向十字路口的宽阔前广场与建筑立面，是辨认拉差帕颂商圈方位的关键。'],operator:['Central Pattana','เซ็นทรัลพัฒนา','Central Pattana（尚泰发展）']},
  'gaysorn-village':{kind:'mall',detail:['Gaysorn is particularly useful for combining shopping with the elevated Lakshmi Shrine visit.','เกษรเหมาะสำหรับเดินชมร้านค้าและแวะศาลพระแม่ลักษมีบนชั้นบน','盖颂适合把购物与楼上吉祥天女神坛参拜安排在一起。'],operator:['Gaysorn Group','กลุ่มเกษร','Gaysorn Group（盖颂集团）']},
  'amarin-plaza':{kind:'mall',detail:['The Chit Lom-side frontage is part of the busy east–west pedestrian shopping corridor.','ด้านฝั่งชิดลมเชื่อมกับแนวถนนคนเดินและย่านการค้า','临奇隆一侧的入口连接繁忙的东西向商业步行走廊。'],operator:['The current Gaysorn Amarin property operator','ผู้ดำเนินงานอาคารเกษรอัมรินทร์ในปัจจุบัน','现行 Gaysorn Amarin 物业运营方']},
@@ -33,7 +34,13 @@ export const details: Record<string,{kind:'mall'|'shrine'|'temple'|'museum'|'par
 };
 
 /** A second location-specific visitor angle in all three languages. */
+const parkVisit: [string,string,string] = [
+  'Take the MRT to Queen Sirikit National Convention Centre and approach from Ratchadaphisek Road. Start by the lake for skyline reflections, then follow signs to the wetland paths. The park opens daily from 04:30 to 22:00.',
+  'นั่งรถไฟฟ้าเอ็มอาร์ทีลงสถานีศูนย์การประชุมแห่งชาติสิริกิติ์ แล้วเข้าสวนจากถนนรัชดาภิเษก เริ่มที่ริมทะเลสาบเพื่อชมเงาตึกบนผิวน้ำ แล้วเดินตามป้ายไปยังพื้นที่ชุ่มน้ำ สวนเปิดทุกวัน 04.30–22.00 น.',
+  '搭 MRT 到诗丽吉王后国家会议中心站，从拉差达披色路一侧入园。先在湖边拍城市倒影，再顺着园内指示走向湿地。公园每日 04:30–22:00 开放。',
+];
 export const visitNotes: Record<string,[string,string,string]> = {
+  "benjakitti-park": parkVisit,
  'centralworld':['Compare the broad public plaza with the enclosed shopping floors; seasonal installations can change the best photo angle.','เปรียบเทียบลานสาธารณะกว้างกับพื้นที่ร้านค้าในอาคาร มุมถ่ายภาพเปลี่ยนตามการจัดงาน','可对比开放广场和室内购物楼层；季节性布置会改变最佳摄影角度。'],
  'gaysorn-village':['The skywalk-facing entrances and upper-floor religious spaces illustrate how worship and retail coexist in this district.','ทางเข้าที่เชื่อมสกายวอล์กและพื้นที่ศาลชั้นบนสะท้อนการอยู่ร่วมกันของศรัทธากับการค้า','临空中步道入口和楼上宗教空间，体现商圈内参拜活动与零售业共存。'],
  'amarin-plaza':['Observe the transition from the exposed intersection to the covered commercial interior, especially during afternoon heat.','สังเกตความต่างระหว่างแยกที่แดดแรงกับพื้นที่ในอาคารช่วงบ่าย','下午可观察烈日下的交叉路口与遮蔽商业空间之间的对比。'],

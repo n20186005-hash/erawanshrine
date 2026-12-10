@@ -5,8 +5,8 @@ import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 interface Props { lang: Lang }
 const {lang}=Astro.props;
-const l={en:{title:'Explore nearby Bangkok',lead:'Combine the Erawan Shrine with neighbouring sacred sites, culture, greenery and shopping. Choose a specific stop for practical directions and visitor notes.',view:'View guide',all:'Explore all 30 nearby places'},th:{title:'เที่ยวต่อรอบศาลเอราวัณ',lead:'จัดเส้นทางจากศาลเอราวัณไปยังศาลใกล้เคียง ศิลปวัฒนธรรม สวนสาธารณะ และแหล่งช้อปปิ้ง',view:'อ่านคู่มือ',all:'ดูสถานที่ใกล้เคียงทั้งหมด 30 แห่ง'},zh:{title:'四面佛周边游览',lead:'从四面佛延伸探索附近神坛、艺术文化、城市绿地和购物地标。点击各景点查看独立游览信息及地图。',view:'查看指南',all:'探索全部 30 处周边地点'}}[lang];
-const featured=['pathum-wanaram','centralworld','siam-discovery','pratunam-market','platinum-fashion-mall','bangkok-art-culture-centre'];
+const l={en:{title:'Explore nearby Bangkok',lead:'Combine the Erawan Shrine with neighbouring sacred sites, culture, greenery and shopping. Choose a specific stop for practical directions and visitor notes.',view:'View guide',all:`Explore all ${nearbyPlaces.length} nearby places`},th:{title:'เที่ยวต่อรอบศาลเอราวัณ',lead:'จัดเส้นทางจากศาลเอราวัณไปยังศาลใกล้เคียง ศิลปวัฒนธรรม สวนสาธารณะ และแหล่งช้อปปิ้ง',view:'อ่านคู่มือ',all:`ดูสถานที่ใกล้เคียงทั้งหมด ${nearbyPlaces.length} แห่ง`},zh:{title:'四面佛周边游览',lead:'从四面佛延伸探索附近神坛、艺术文化、城市绿地和购物地标。点击各景点查看独立游览信息及地图。',view:'查看指南',all:`探索全部 ${nearbyPlaces.length} 处周边地点`}}[lang];
+const featured=['pathum-wanaram','centralworld','siam-discovery','pratunam-market','platinum-fashion-mall','bangkok-art-culture-centre','benjakitti-park'];
 ---
 <section id="nearby" class="py-16 bg-ivory text-ink border-t border-gold/20">
   <div class="max-w-7xl mx-auto px-5">
